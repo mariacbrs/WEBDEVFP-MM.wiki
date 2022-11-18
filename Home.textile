@@ -1,3 +1,6 @@
+
+![homepage_structure](https://user-images.githubusercontent.com/116197928/202620062-aac55cb7-bb72-453b-b13b-0db6fecaf5f1.png)
+![homepage_structure](https://user-images.githubusercontent.com/116197928/202620153-87745342-0f93-4622-a779-04431ddbb433.png)
 # 1 SELECT A TOPIC : cinematic industry
 
 # BUILT HTML AND HOMEPAGE:
