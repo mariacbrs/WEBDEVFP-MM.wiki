@@ -1,16 +1,19 @@
-# 1 SELECT A TOPIC :
-      ## 1-1 Subtopic: 
-      ## 1-2 Subtopic:
+# 1 SELECT A TOPIC : cinematic industry
 
 # BUILT HTML AND HOMEPAGE:
   ## header
-  ## main: -content 1
-           -content 2
-  ## contact
+  ## main: 
+  -history of the industry section
+  -Vancouver in
+  -miku section :  tv shows - soap operas, tv series (cw), j-dorama, netflix series, commercial. 
+  -maria clara section : movies - mumblecore movement, famous actors, movie theater, oscars, streaming movies. 
+  - contact section: form: name, gender, email, phone number, favorite tv show, favorite movie, textarea(why you love cinematic industry), subscriptions for emails (checkbox), Canada Province: BC, NL, AB, SK, PE, MB, NB, NS, QC, ON
   ## footer
 
-# Maria page: - 5 sections
+# Maria page: 
+ 5 sections
 # Miku page: - 5 sections
+vsf vancouver
 
               
 
